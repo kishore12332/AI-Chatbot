@@ -1,0 +1,8 @@
+{
+  "id": "kiosk_shore_temple_road",
+  "name": "Visitor Center",
+  "full_name": "Tourist Information Point, Shore Temple Road",
+  "latitude": 12.616489,
+  "longitude": 80.196392,
+  "notes": "Position of the OpenStreetMap information point on the Shore Temple approach road. Move these coordinates to wherever the physical kiosk is installed, then run `npm run assets:fetch` and `npm run db:seed` to recalculate every route."
+}

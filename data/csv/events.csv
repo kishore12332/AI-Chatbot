@@ -1,0 +1,9 @@
+id,title,time_rule,days,icon,place_id,description,start_date,end_date,is_active
+evt_sunrise,Sunrise over the Bay of Bengal,sunrise,daily,sunrise,place_mahabalipuram_beach,Watch the sun rise behind the Shore Temple from the beach.,,,1
+evt_monuments_open,Monuments open (ASI),06:00,daily,gate,place_shore_temple,"Shore Temple, Pancha Rathas and the hill monuments open for visitors. One ticket covers all ASI sites for the day.",,,1
+evt_carvers,Stone carvers at work,09:30,daily,chisel,,Sculptors along the main streets are usually busy from mid-morning — a good time to watch granite being shaped.,,,1
+evt_lighthouse,Lighthouse opens,10:00,daily,lighthouse,place_lighthouse,Climb up for panoramic views of the coast. Timings can change — confirm at the gate.,,,1
+evt_lunch,Lunch: coastal Tamil cuisine,12:30,daily,food,,"Break for a vegetarian thali or fresh seafood, and sit out the hottest hours.",,,1
+evt_golden_hour,Golden hour at Pancha Rathas,sunset-75,daily,camera,place_pancha_rathas,The monoliths glow orange in the late light — the best photos of the day.,,,1
+evt_last_entry,Monuments closing soon,17:30,daily,info,,ASI monuments close around 6 PM. Head to your last stop now.,,,1
+evt_sunset,Sunset on the beach,sunset,daily,sunset,place_mahabalipuram_beach,End the day with a slow walk along the shore.,,,1

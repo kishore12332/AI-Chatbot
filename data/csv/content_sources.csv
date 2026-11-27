@@ -1,0 +1,12 @@
+id,entity_type,entity_id,source_url,source_name,license_notes,verified_at
+src_wiki_tiger_cave,place,place_tiger_cave,https://en.wikipedia.org/wiki/Tiger_Cave_(India),Wikipedia — Tiger Cave (India),CC BY-SA; facts summarised in our own words. Coordinates from OpenStreetMap (ODbL).,2026-11-21
+src_wiki_olakkannesvara,place,place_olakkannesvara_temple,https://en.wikipedia.org/wiki/Olakkannesvara_Temple,Wikipedia — Olakkannesvara Temple,CC BY-SA; facts summarised in our own words. Coordinates from OpenStreetMap (ODbL).,2026-11-21
+src_wiki_krishna_mandapam,place,place_krishna_mandapam,"https://en.wikipedia.org/wiki/Krishna_Mandapam,_Mahabalipuram","Wikipedia — Krishna Mandapam, Mahabalipuram",CC BY-SA; facts summarised in our own words. Coordinates from OpenStreetMap (ODbL).,2026-11-21
+src_osrm_routes,route,kiosk_routes,https://routing.openstreetmap.de/,FOSSGIS OSRM routing on OpenStreetMap data,"Walking/driving routes from the kiosk, map data © OpenStreetMap contributors (ODbL).",2026-11-21
+src_unesco_group,destination,dest_mahabalipuram,https://whc.unesco.org/en/list/249/,UNESCO World Heritage Centre — Group of Monuments at Mahabalipuram,Official UNESCO site description; used for heritage facts and dating.,2026-03-26
+src_asi_mahabalipuram,destination,dest_mahabalipuram,https://asi.nic.in/pages/WorldHeritageMahabalipuram,Archaeological Survey of India — Mahabalipuram,"Official ASI page for monument background, hours, and fee guidance.",2026-03-26
+src_wikivoyage,destination,dest_mahabalipuram,https://en.wikivoyage.org/wiki/Mamallapuram,Wikivoyage — Mamallapuram,CC BY-SA travel guide used for coordinates and visitor orientation.,2026-03-26
+src_culture_ministry,knowledge_article,article_unesco,https://culture.gov.in/group-monuments-mahabalipuram,Ministry of Culture — Group of Monuments at Mahabalipuram,Government summary of UNESCO inscription and monument types.,2026-03-26
+src_shore_wiki,place,place_shore_temple,https://en.wikipedia.org/wiki/Shore_Temple,Wikipedia — Shore Temple,CC BY-SA; used for coordinates and dating cross-check.,2026-03-26
+src_incredible_india_shore,place,place_shore_temple,https://www.incredibleindia.gov.in/en/tamil-nadu/mamallapuram/shore-temple,Incredible India — Shore Temple,Official tourism description and published visiting hours.,2026-03-26
+src_lighthouse_wiki,place,place_lighthouse,https://en.wikipedia.org/wiki/Mahabalipuram_Lighthouse,Wikipedia — Mahabalipuram Lighthouse,CC BY-SA; used for lighthouse coordinates and historical notes.,2026-03-26

@@ -1,0 +1,247 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/* Design tokens — soft lavender "glass" theme from the kiosk mockups  */
+/* ------------------------------------------------------------------ */
+:root {
+  color-scheme: light;
+  --bg: #ece8fb;
+  --ink: #1d1a38;
+  --muted: #5d5878;
+  --faint: #8c87a6;
+  --line: #e4def6;
+  --glass: rgb(255 255 255 / 0.74);
+  --glass-strong: rgb(255 255 255 / 0.9);
+  --glass-border: rgb(255 255 255 / 0.95);
+  --primary: #6c47ff;
+  --primary-2: #8f6dff;
+  --primary-ink: #4b2fd1;
+  --primary-soft: #efeaff;
+  --green: #2c8a45;
+  --green-soft: #def4e2;
+  --amber: #a5660b;
+  --amber-soft: #fdf0d8;
+  --rose: #c2334d;
+  --shadow: 0 18px 40px -22px rgb(58 36 150 / 0.45);
+  --shadow-sm: 0 6px 18px -10px rgb(58 36 150 / 0.4);
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), var(--font-ta), var(--font-te), var(--font-deva), var(--font-ml), var(--font-bn), system-ui, sans-serif;
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-primary-ink: var(--primary-ink);
+  --color-primary-soft: var(--primary-soft);
+}
+
+html {
+  background: var(--bg);
+}
+
+html,
+body {
+  color: var(--ink);
+  font-family: var(--font-jakarta), var(--font-ta), var(--font-te), var(--font-deva), var(--font-ml), var(--font-bn), system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Indian scripts need a little more room between lines */
+html:not([data-lang="en"])[data-lang] body {
+  line-height: 1.6;
+}
+html:not([data-lang="en"])[data-lang] :is(h1, h2) {
+  line-height: 1.3;
+}
+
+/*
+ * Home screen sizing per script. Tamil, Malayalam and Telugu words are much
+ * longer than English at the same size, Bengali/Marathi/Hindi a little — so
+ * those languages get slightly smaller type here to keep the Home layout
+ * (headline, agenda, the three cards) the same shape as in English.
+ * Unlayered rules, so they win over the Tailwind size utilities.
+ */
+html:is([data-lang="ta"], [data-lang="ml"], [data-lang="te"]) {
+  --home-title: clamp(28px, 1.6vw + 12px, 42px);
+  --home-intro: 15.5px;
+  --home-intro-w: 720px;
+  --card-title: 15.5px;
+  --card-sub: 12.5px;
+  --agenda-title: 15.5px;
+  --agenda-row: 14px;
+}
+html:is([data-lang="bn"], [data-lang="mr"], [data-lang="hi"]) {
+  --home-title: clamp(30px, 1.8vw + 12px, 46px);
+  --home-intro: 16px;
+  --card-title: 17px;
+  --card-sub: 13px;
+  --agenda-title: 16px;
+  --agenda-row: 14.5px;
+}
+html:not([data-lang="en"])[data-lang] {
+  .home-title { font-size: var(--home-title); }
+  .home-intro { font-size: var(--home-intro); line-height: 1.65; max-width: var(--home-intro-w, 640px); }
+  .card-title { font-size: var(--card-title); line-height: 1.3; }
+  .card-sub { font-size: var(--card-sub); line-height: 1.45; }
+  .agenda-title { font-size: var(--agenda-title); }
+  .agenda-row { font-size: var(--agenda-row); line-height: 1.4; }
+}
+
+/* Set by the inline language script until the saved language is applied (no English flash) */
+html.i18n-wait body {
+  visibility: hidden;
+}
+
+button:not(:disabled),
+[role="button"] {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+
+@layer components {
+  /* Frosted card */
+  .glass {
+    background: var(--glass);
+    border: 1.5px solid var(--glass-border);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(18px) saturate(1.3);
+    -webkit-backdrop-filter: blur(18px) saturate(1.3);
+  }
+  .glass-strong {
+    background: var(--glass-strong);
+    border: 1.5px solid var(--glass-border);
+    box-shadow: var(--shadow-sm);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    border-radius: 16px;
+    padding: 0.95rem 1.4rem;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(135deg, var(--primary-2), var(--primary));
+    box-shadow: 0 12px 24px -12px rgb(108 71 255 / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.3);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn-primary:hover {
+    box-shadow: 0 16px 28px -12px rgb(108 71 255 / 0.9), inset 0 1px 0 rgb(255 255 255 / 0.3);
+  }
+  .btn-primary:active,
+  .btn-ghost:active,
+  .press:active {
+    transform: scale(0.98);
+  }
+
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    border-radius: 16px;
+    padding: 0.95rem 1.4rem;
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--glass-strong);
+    border: 1.5px solid var(--line);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .btn-ghost:hover {
+    border-color: var(--primary-2);
+  }
+
+  .pill {
+    border-radius: 999px;
+    padding: 0.55rem 1.25rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    white-space: nowrap;
+    background: var(--glass-strong);
+    border: 1.5px solid var(--glass-border);
+    color: var(--ink);
+    box-shadow: var(--shadow-sm);
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .pill[aria-pressed="true"] {
+    color: #fff;
+    background: linear-gradient(135deg, var(--primary-2), var(--primary));
+    border-color: transparent;
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    border-radius: 999px;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #fff;
+    background: rgb(255 255 255 / 0.22);
+    border: 1px solid rgb(255 255 255 / 0.35);
+    backdrop-filter: blur(6px);
+  }
+
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    padding: 0.55rem 1.1rem 0.55rem 0.85rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes wave {
+  0%, 60%, 100% { transform: rotate(0); }
+  10%, 30% { transform: rotate(16deg); }
+  20%, 40% { transform: rotate(-8deg); }
+}
+
+/* Gentle entrance for screens */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+  * {
+    transition: none !important;
+  }
+}
+
+/* MapLibre controls in theme colours */
+.maplibregl-ctrl-attrib {
+  font-size: 10px;
+}

@@ -1,0 +1,86 @@
+{
+  "_help": [
+    "Each event appears on the Home screen's 'Today's Event Agenda'.",
+    "time: a clock time like \"10:00\", or a sun-based time the app calculates for each day:",
+    "      \"sunrise\", \"sunrise+30\", \"sunset\", \"sunset-60\" (minutes before/after).",
+    "days: \"daily\" or a list of weekdays, e.g. [\"sat\", \"sun\"].",
+    "start_date / end_date (optional, YYYY-MM-DD): only show the event within that window, e.g. a festival.",
+    "icon: one of sunrise, sunset, gate, chisel, food, camera, music, lighthouse, walk, info.",
+    "place_id (optional): tapping the event opens that place.",
+    "After editing, run: npm run db:seed"
+  ],
+  "events": [
+    {
+      "id": "evt_sunrise",
+      "title": "Sunrise over the Bay of Bengal",
+      "time": "sunrise",
+      "days": "daily",
+      "icon": "sunrise",
+      "place_id": "place_mahabalipuram_beach",
+      "description": "Watch the sun rise behind the Shore Temple from the beach."
+    },
+    {
+      "id": "evt_monuments_open",
+      "title": "Monuments open (ASI)",
+      "time": "06:00",
+      "days": "daily",
+      "icon": "gate",
+      "place_id": "place_shore_temple",
+      "description": "Shore Temple, Pancha Rathas and the hill monuments open for visitors. One ticket covers all ASI sites for the day."
+    },
+    {
+      "id": "evt_carvers",
+      "title": "Stone carvers at work",
+      "time": "09:30",
+      "days": "daily",
+      "icon": "chisel",
+      "place_id": null,
+      "description": "Sculptors along the main streets are usually busy from mid-morning — a good time to watch granite being shaped."
+    },
+    {
+      "id": "evt_lighthouse",
+      "title": "Lighthouse opens",
+      "time": "10:00",
+      "days": "daily",
+      "icon": "lighthouse",
+      "place_id": "place_lighthouse",
+      "description": "Climb up for panoramic views of the coast. Timings can change — confirm at the gate."
+    },
+    {
+      "id": "evt_lunch",
+      "title": "Lunch: coastal Tamil cuisine",
+      "time": "12:30",
+      "days": "daily",
+      "icon": "food",
+      "place_id": null,
+      "description": "Break for a vegetarian thali or fresh seafood, and sit out the hottest hours."
+    },
+    {
+      "id": "evt_golden_hour",
+      "title": "Golden hour at Pancha Rathas",
+      "time": "sunset-75",
+      "days": "daily",
+      "icon": "camera",
+      "place_id": "place_pancha_rathas",
+      "description": "The monoliths glow orange in the late light — the best photos of the day."
+    },
+    {
+      "id": "evt_last_entry",
+      "title": "Monuments closing soon",
+      "time": "17:30",
+      "days": "daily",
+      "icon": "info",
+      "place_id": null,
+      "description": "ASI monuments close around 6 PM. Head to your last stop now."
+    },
+    {
+      "id": "evt_sunset",
+      "title": "Sunset on the beach",
+      "time": "sunset",
+      "days": "daily",
+      "icon": "sunset",
+      "place_id": "place_mahabalipuram_beach",
+      "description": "End the day with a slow walk along the shore."
+    }
+  ]
+}
